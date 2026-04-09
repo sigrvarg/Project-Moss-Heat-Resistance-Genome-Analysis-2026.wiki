@@ -22,7 +22,8 @@ work and manage your available space!)
 Software: 
 
 Reads preprocessing:
-    isn't it already preprocessed?
+    FASTQ on 
+
 
 Genome assembly +  polish: 
     - Nanopore: Flye, 
@@ -39,6 +40,7 @@ Functional annotation:
     EggNOGmapper
 
 Differential expression, DE, analysis + comparisons:
+    mapping?: BWA or STAR
     DESeq2- r package
 
 Visualize?
@@ -47,7 +49,7 @@ Visualize?
 Genome scaffolding:
     HiC: damtools or Picard to filter out secondary alignments and mark optical duplicates, for scaffolding use Yahs
     
-
+[text](https://canva.link/5khtd8vj5pzonix)
 genome analysis/
 |—— analysis
 |   |—— preprocessing
