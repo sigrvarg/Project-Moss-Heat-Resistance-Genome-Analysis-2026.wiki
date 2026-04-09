@@ -49,7 +49,7 @@ Visualize?
 Genome scaffolding:
     HiC: damtools or Picard to filter out secondary alignments and mark optical duplicates, for scaffolding use Yahs
     
-[text](https://canva.link/5khtd8vj5pzonix)
+(![alt](url))
 genome analysis/
 |—— analysis
 |   |—— preprocessing
