@@ -49,20 +49,4 @@ Visualize?
 Genome scaffolding:
     HiC: damtools or Picard to filter out secondary alignments and mark optical duplicates, for scaffolding use Yahs
     
-(![alt](url))
-genome analysis/
-|—— analysis
-|   |—— preprocessing
-|   |—— genome_assembly
-|   |—— structural_annotation
-|
-|—— code
-|   |—— preprocessing
-|   |—— genome_assembly
-|   |—— structural_annotation
-|—— data
-    |——metadata
-    |
-    |—— raw data
-    |
-    |—— trimmed data
+(![alt](https://github.com/sigrvarg/Project-Moss-Heat-Resistance-Genome-Analysis-2026/blob/main/Assembly.png))
