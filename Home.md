@@ -1,1 +1,1 @@
-home
+Welcome to the home page of the project Heat Resistance in Moss - Genome Analysis 2026.
