@@ -15,7 +15,7 @@ The aim of the project is to produce the following main findings:
 Reads preprocessing is performed using FastQC and Trimmomatic on the short reads. Genome assembly is performed on the long nanopore reads using Flye, and errors are corrected using short read Illumina sequences with Pilon. The quality of the assembly is the performed using QUAST and BUSCO. Before annotation, the assembly repeat regions are masked using RepeatMasker. The genome is the structurally annotated using BRAKER3 and then functionally annotated with eggNOGmapper. In order to identify differentially expressed genes, RNA sequences are mapped using STAR and analysed using the R package DeSeq2. Visualization can then be performed with IGV since it compares short reads to long reads and also genomic annotation. An extra analysis in the form of HiC scaffolding can also be performed. Damtools or Picard is used to filter out secondary alignments and mark optical duplicates and Yahs is used for scaffolding.
     
 ## Workflow Chart
-<img width="2304" height="696" alt="Assembly (2)" src="https://github.com/user-attachments/assets/9a7a3c40-41d7-4494-892e-3ad24ce1a457" />
+<img width="2504" height="696" alt="Assembly (2)" src="https://github.com/user-attachments/assets/9a7a3c40-41d7-4494-892e-3ad24ce1a457" />
 
 ## Time plan - Soft Deadlines
 With the assumption that a little more time than stated in the instructions might be needed and that if the instructions states that it takes 5 hours with 4 cores, it should take 10 hours with 2 cores, which is the core limit for the project.
