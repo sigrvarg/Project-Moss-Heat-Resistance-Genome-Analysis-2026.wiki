@@ -32,8 +32,7 @@ Visualization can then be performed with IGV since it compares short reads to lo
 An extra analysis in the form of HiC scaffolding can also be performed. Damtools or Picard is used to filter out secondary alignments and mark optical duplicates andYahs is used for scaffolding.
     
 ## Workflow Chart
-![alt](https://github.com/sigrvarg/Project-Moss-Heat-Resistance-Genome-Analysis-2026/blob/main/Assembly.png)
-
+![alt](https://github.com/sigrvarg/Project-Moss-Heat-Resistance-Genome-Analysis-2026/blob/main/Assembly%20(1).png)
 ## Soft Deadlines
 With the assumption that a little more time than stated in the instructions might be needed and that if the instructions states that it takes 5 hours with 4 cores, it should take 10 hours with 2 cores, which is the core limit for the project.
 
