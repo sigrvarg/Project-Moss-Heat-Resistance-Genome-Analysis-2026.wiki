@@ -55,3 +55,22 @@ C:8.7%[S:7.3%,D:1.4%],F:0.5%,M:90.8%,n:425
 	2	Fragmented BUSCOs (F)			   
 	386	Missing BUSCOs (M)			   
 	425	Total BUSCO groups searched	
+
+egggNOG annotations summary:
+
+| Gene ID | Regulation | Gene Function | KEGG | GO annotation | eggNOG_OG |
+| g721 | Downregulated | nucleobase-ascorbate transporter | ko:K14611 | GO:0005575,GO:0005623,GO:0005886,GO:0016020,GO:0044464,GO:0071944 | COG2233@1|root,KOG1292@2759|Eukaryota,37QS3@33090|Viridiplantae,3G7P2@35493|Streptophyta |
+| g1324 | Downregulated | - | - | - | - |
+| g692 | Downregulated | Remorin-like | - | GO:0005575,GO:0005622,GO:0005623,GO:0005737,GO:0005773,GO:0005886,GO:0005911,GO:0009506,GO:0016020,GO:0030054,GO:0043226,GO:0043227,GO:0043229,GO:0043231,GO:0044424,GO:0044444,GO:0044464,GO:0055044,GO:0071944 | 29TJ0@1|root,2RXGE@2759|Eukaryota,37V44@33090|Viridiplantae,3GHY9@35493|Streptophyta |
+| g1530 | Downregulated | Belongs to the ABC transporter superfamily. ABCG family. PDR (TC 3.A.1.205) subfamily | - | GO:0000041,GO:0001101,GO:0002376,GO:0003674 | COG1131@1|root,KOG0065@2759|Eukaryota,37MJI@33090|Viridiplantae,3G9AG@35493|Streptophyta |
+| g68 | Downregulated | Myb family transcription factor | - | - | 28KG7@1|root,2QVJ9@2759|Eukaryota,37PR1@33090|Viridiplantae,3GB4D@35493|Streptophyta |
+| g1326 | Downregulated | No apical meristem (NAM) protein | - | - | COG0012@1|root,2QS0E@2759|Eukaryota,37RZS@33090|Viridiplantae,3GD22@35493|Streptophyta,3KNFV@4447|Liliopsida,3ID6P@38820|Poales	35493|Streptophyta |
+| g218 | Upregulated | - | - | - | - |
+| g1632  | Upregulated | YGGT family | - | - | COG0762@1|root,2S1YI@2759|Eukaryota,37XD9@33090|Viridiplantae,3GJFS@35493|Streptophyta |
+| g205 | Upregulated | - | - | - | 2EICD@1|root,2SNTG@2759|Eukaryota,37ZVG@33090|Viridiplantae	33090|Viridiplantae |
+| g19 | Upregulated| Cell Division | ko:K13525 | - | COG0464@1|root,KOG0730@2759|Eukaryota,37KI9@33090|Viridiplantae,3G7QA@35493|Streptophyta,3KRJX@4447|Liliopsida,3IGKP@38820|Poales | 
+| g1230 | Upregulated | - | - | - | - |
+| g1055 | Upregulated | - | - | - | - |
+| g841 | Upregulated | Belongs to the heat shock protein 70 family | ko:K03283 | GO:0005575,GO:0005576,GO:0005622,GO:0005623,GO:0005737 | COG0443@1|root,KOG0102@2759|Eukaryota,37IHK@33090|Viridiplantae,3G7BX@35493|Streptophyta |
+| g816 | Upregulated | - | - | - | - |
+| g77 | Upregulated | - | - | - | - |
