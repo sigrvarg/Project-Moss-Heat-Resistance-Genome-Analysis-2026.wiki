@@ -98,6 +98,37 @@ The assembled genome was evaluated in several ways. Measures of assembly quality
 
 ## Quast
 
+### Report file from QUAST run
+
+| Statistics without reference | pilon |
+|---|---:|
+| # contigs | 18 |
+| # contigs (>= 0 bp) | 18 |
+| # contigs (>= 1000 bp) | 18 |
+| # contigs (>= 5000 bp) | 14 |
+| # contigs (>= 10000 bp) | 13 |
+| # contigs (>= 25000 bp) | 11 |
+| # contigs (>= 50000 bp) | 9 |
+| Largest contig | 5,065,526 |
+| Total length | 13,052,022 |
+| Total length (>= 0 bp) | 13,052,022 |
+| Total length (>= 1000 bp) | 13,052,022 |
+| Total length (>= 5000 bp) | 13,038,140 |
+| Total length (>= 10000 bp) | 13,030,032 |
+| Total length (>= 25000 bp) | 13,006,050 |
+| Total length (>= 50000 bp) | 12,931,295 |
+| N50 | 2,972,832 |
+| N90 | 857,409 |
+| auN | 3,032,943 |
+| L50 | 2 |
+| L90 | 6 |
+| GC (%) | 41.68 |
+| Mismatches | – |
+| # N's per 100 kbp | 0 |
+| # N's | 0 |
+
+### Cumulative length plot
+
 <div align="center">
   <img 
     src="https://github.com/user-attachments/assets/eabb8861-57b9-4b17-9489-d1fddd2f0d70" 
@@ -106,7 +137,6 @@ The assembled genome was evaluated in several ways. Measures of assembly quality
   <br>
   <b>a)</b> Cumulative length of contigs after Pilon genome polishing, from Quast quality assessment. 
 </div>
-
 
 
 ## Functional annotation
