@@ -265,16 +265,20 @@ Figure showing the expression level of all genes classified as relevant. Genes a
 <img width="450" height="500" alt="Heatmap_significant_genes_3" src="https://github.com/user-attachments/assets/63dcaa0c-1912-4c17-b8a6-83c581156dff" />
 
 ### Dispersion plot
-Figure showing 
+Figure showing the degree of variation between biological replicates in relation to the dispersion trend.
 <img width="500" height="300" alt="Dispersion_plot_2" src="https://github.com/user-attachments/assets/ebc6556a-88b5-44d3-b62e-b7162b9a132b" />
 
 ### MA plot
+Figure showing how gene expression changes between conditions compared to the expression level. 
 <img width="700" height="500" alt="MA_plot_8" src="https://github.com/user-attachments/assets/c15322b5-1a44-4d09-a1ab-353758d00880" />
 
 ### Volcano plot
+Figure showing the differential expression of specific genes through logFold change.
 <img width="600" height="500" alt="Volcano_plot_2" src="https://github.com/user-attachments/assets/52696492-587d-42f4-b2c5-b20913a17931" />
 
 ### PCA plot
+Figure showing differences between samples.
+
 <img width="600" height="500" alt="PCA_plot_2" src="https://github.com/user-attachments/assets/3c082893-ce51-48e4-acc7-efad858e3f41" />
 
 ## Extra Analysis: Assembly evaluation with Mercury
