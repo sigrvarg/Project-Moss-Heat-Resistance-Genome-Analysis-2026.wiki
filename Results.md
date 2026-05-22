@@ -172,6 +172,50 @@ Table describing DNA long reads assembly metrics for assembly with Flye:
   <b>a)</b> Cumulative length of contigs after Pilon genome polishing, from Quast quality assessment. 
 </div>
 
+## RepeatMasker
+
+### Table over genome summary statistics from RepeatMasker
+
+| Metric | Value |
+|---|---:|
+| File name | pilon.fasta |
+| Sequences | 18 |
+| Total length | 13,052,022 bp |
+| Length excl. N/X-runs | 13,052,022 bp |
+| GC level | 41.68% |
+| Bases masked | 2,025,972 bp |
+| Bases masked (%) | 15.52% |
+
+### Table over RepeatMasker content
+
+| Element | Number | Occupied length (bp) | Percentage |
+|---|---:|---:|---:|
+| Retroelements | 246 | 386,539 | 2.96% |
+| └─ SINEs | 0 | 0 | 0.00% |
+| └─ Penelope | 0 | 0 | 0.00% |
+| └─ LINEs | 0 | 0 | 0.00% |
+| └─ LTR elements | 246 | 386,539 | 2.96% |
+| &nbsp;&nbsp;&nbsp;&nbsp;└─ BEL/Pao | 0 | 0 | 0.00% |
+| &nbsp;&nbsp;&nbsp;&nbsp;└─ Ty1/Copia | 7 | 4,906 | 0.04% |
+| &nbsp;&nbsp;&nbsp;&nbsp;└─ Gypsy/DIRS1 | 239 | 381,633 | 2.92% |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Retroviral | 0 | 0 | 0.00% |
+| DNA transposons | 93 | 69,360 | 0.53% |
+| └─ hobo-Activator | 0 | 0 | 0.00% |
+| └─ Tc1-IS630-Pogo | 74 | 38,770 | 0.30% |
+| └─ En-Spm | 0 | 0 | 0.00% |
+| └─ MULE-MuDR | 0 | 0 | 0.00% |
+| └─ PiggyBac | 0 | 0 | 0.00% |
+| └─ Tourist/Harbinger | 0 | 0 | 0.00% |
+| └─ Other (Mirage, P-element, Transib) | 0 | 0 | 0.00% |
+| Rolling-circles | 0 | 0 | 0.00% |
+| Unclassified | 4,147 | 1,570,073 | 12.03% |
+| Total interspersed repeats | – | 2,025,972 | 15.52% |
+| Small RNA | 0 | 0 | 0.00% |
+| Satellites | 0 | 0 | 0.00% |
+| Simple repeats | 0 | 0 | 0.00% |
+| Low complexity | 0 | 0 | 0.00% |
+
+
 ## BRAKER3
 The total number of genes found in the BRAKER3 run was 2612. Since the assembly length for the chromosome is 13052022, this results in a gene density of 200.1. In the original article, the genome had a gene density of 143.9. Since this is a gene dense chromosome, this could be reasonable.  
 
