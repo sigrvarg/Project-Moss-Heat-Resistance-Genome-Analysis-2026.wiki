@@ -117,6 +117,9 @@ Table describing DNA long reads assembly metrics for assembly with Flye:
   <b>a)</b> Assembly evaluation graph of contigs visualized in Bandage. 
 </div>
 
+### Pilon Polishing
+13052022 long assembly
+
 ### BUSCO 
 | BUSCO statistics|  |
 | --- | --- |	   
@@ -169,6 +172,8 @@ Table describing DNA long reads assembly metrics for assembly with Flye:
   <b>a)</b> Cumulative length of contigs after Pilon genome polishing, from Quast quality assessment. 
 </div>
 
+## BRAKER3
+The total number of genes found in the BRAKER3 run was 2612. Since the assembly length for the chromosome is 13052022, this results in a gene density of 200.1. In the original article, the genome had a gene density of 143.9. Since this is a gene dense chromosome, this could be reasonable.  
 
 ## Functional annotation
 ### eggNOG annotations summary:
