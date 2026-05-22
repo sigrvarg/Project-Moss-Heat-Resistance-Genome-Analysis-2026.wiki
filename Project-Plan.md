@@ -1,4 +1,8 @@
 # Project Plan Genome Analysis of Heat Resistance of Moss
+## Introduction
+To organize and plan the work of this project, the following project plan details the aim, main analyses, softwares and timeline that structures this project. The main objectives listed below are all part of the analysis which will result in an assembled and annotated chromosome 3, which is used to identify genes which are differentially expressed in the moss due to heat stressors. The data is organized according to the chart on the page Data Structure in the wiki.  
+
+The workflow and timeline below identify some bottle necks and possibilities for parallell analysis. The main bottle neck is assembly with Flye, which will be time consuming and is a requirement for further analysis. One possibilitiy for parallell analysis are to run RNA trimming and quality control at any time before the quality control of the genome is complete, for example while Flye assembly is running. Another possibility is to do functional annotation in parallell with read counting and DE analysis. 
 
 ## Objectives
 The aim of the project is to produce the following main findings:
