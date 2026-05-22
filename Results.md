@@ -71,7 +71,13 @@ The initial quality assessment was performed with FastQC, 0.12.1-Java-17. FastQC
     </tr>
   </table>
 </div>
-
+## Reads Trimming
+From Trimmomatic, the following number of reads were trimmed. For simplicity, 2 of the 6 RNA samples have been included 
+| Sample | Reads trimmed |
+| --- | --- |
+| | |
+| | |
+| | |
 ## Genome Assembly Evaluation
 The assembled genome was evaluated in several ways. Measures of assembly quality and visualization is used to evaluate and explain the results of the project. Here the evaluation results from Flye, 2.9.6-GCC-13.3.0, are displayed in a graph showing the contig assembly.  
 
