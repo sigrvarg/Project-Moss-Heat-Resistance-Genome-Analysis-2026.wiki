@@ -50,7 +50,7 @@ The initial quality assessment was performed with FastQC, 0.12.1-Java-17. FastQC
   </table>
 </div>
 
-### Heat treated sampel 1
+### Heat treated sample 1
 <div align="center">
   <table>
     <tr>
@@ -73,19 +73,20 @@ The initial quality assessment was performed with FastQC, 0.12.1-Java-17. FastQC
 </div>
 
 ## Reads Trimming
-From Trimmomatic, the following number of reads were trimmed. For simplicity, 2 of the 6 RNA samples have been included 
+### From Trimmomatic, the following number of reads were trimmed. For simplicity, 2 of the 6 RNA samples have been included 
 
 | Sample | Reads trimmed |
 | --- | --- |
 | chr3 forward F1 | 242 919 |
 | Control 1 | 425 970 |
 | Heat 1 | 405 302 |
-## Genome Assembly Evaluation
+
+# Genome Assembly Evaluation
 The assembled genome was evaluated in several ways. Measures of assembly quality and visualization is used to evaluate and explain the results of the project. Here the evaluation results from Flye, 2.9.6-GCC-13.3.0, are displayed in a graph showing the contig assembly.  
 
-### Flye assembly
+## Flye assembly
 
-Table describing DNA long reads assembly metrics for assembly with Flye:
+### Table describing DNA long reads assembly metrics for assembly with Flye:
 | seq_name | length | cov. | circ. | repeat | mult. | alt_group | graph_path |
 |---|---:|---:|:---:|:---:|---:|:---:|---|
 | contig_2 | 5054216 | 598 | N | N | 1 | * | 2,31,-32,31,-32,31,-32,31 |
@@ -108,6 +109,7 @@ Table describing DNA long reads assembly metrics for assembly with Flye:
 | contig_15 | 2389 | 120 | N | N | 120 | * | *,15,* |
 
 
+### Figure showing the assembly generated from Flye visualized as a graph generated with Bandage.
 <div align="center">
   <img 
     src="https://github.com/user-attachments/assets/91a166f8-79e4-4d04-bdb9-3d9c99be1f32"
@@ -117,10 +119,12 @@ Table describing DNA long reads assembly metrics for assembly with Flye:
   <b>a)</b> Assembly evaluation graph of contigs visualized in Bandage. 
 </div>
 
-### Pilon Polishing
-13052022 long assembly
+## Pilon Polishing
+Pilon was run locally on a laptop since the UPPMAX project was not available at the time. The slurm that would have been used is available under the Code section.
 
-### BUSCO 
+## BUSCO 
+### Table over the main BUSCO statistics:
+
 | BUSCO statistics|  |
 | --- | --- |	   
 |	37, 8.7%	| Complete BUSCOs (C)		|	   
@@ -131,7 +135,6 @@ Table describing DNA long reads assembly metrics for assembly with Flye:
 |	425	| Total BUSCO groups searched	|
 
 ## Quast
-
 ### Report file from QUAST run
 
 | Statistics without reference | pilon |
@@ -162,6 +165,8 @@ Table describing DNA long reads assembly metrics for assembly with Flye:
 | # N's | 0 |
 
 ### Cumulative length plot
+
+### Figure showing the cumulative length of contigs, how the length of each contig contributes to the total assembly length. 
 
 <div align="center">
   <img 
@@ -215,6 +220,17 @@ Table describing DNA long reads assembly metrics for assembly with Flye:
 | Simple repeats | 0 | 0 | 0.00% |
 | Low complexity | 0 | 0 | 0.00% |
 
+## Hisat2 RNA mapping
+Table over the percentage of reads mapped to the genome using Hisat2. 
+
+| Sample | % Mapped Reads |
+| --- | --- |
+| Control 1 | 9.4% |
+| Control 2 | 7.63% |
+| Control 3 | 7.83% |
+| Heat 1 | 8.23% |
+| Heat 2 | 8.04% |
+| Heat 3 | 8.69% |
 
 ## BRAKER3
 The total number of genes found in the BRAKER3 run was 2612. Since the assembly length for the chromosome is 13052022, this results in a gene density of 200.1. In the original article, the genome had a gene density of 143.9. Since this is a gene dense chromosome, this could be reasonable.  
@@ -244,9 +260,12 @@ The total number of genes found in the BRAKER3 run was 2612. Since the assembly 
 ## De analysis 
 
 ### Heatmap
+Figure showing the expression level of all genes classified as relevant. Genes are divided into control samples and heat treated samples.
+
 <img width="450" height="500" alt="Heatmap_significant_genes_3" src="https://github.com/user-attachments/assets/63dcaa0c-1912-4c17-b8a6-83c581156dff" />
 
 ### Dispersion plot
+Figure showing 
 <img width="500" height="300" alt="Dispersion_plot_2" src="https://github.com/user-attachments/assets/ebc6556a-88b5-44d3-b62e-b7162b9a132b" />
 
 ### MA plot
