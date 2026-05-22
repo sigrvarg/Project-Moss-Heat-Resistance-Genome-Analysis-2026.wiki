@@ -26,15 +26,20 @@ To perform masking, Repeatmodeler, version 2.0.7-foss-2024a, was used to build a
 RNA reads were mapped to the polished genome to find which parts of the chromosome were transcribed into proteins. For this analysis, version 2.2.1-gompi-2024a of Hisat2 was used. A genome index was created and then used to run Hisat2 on the genome which resulted in a bam file. 
 
 ### 8. Structural Annotation, BRAKER3
-BRAKER3 was used, softmasking, contigs longer than 5000 because of the quality scores after pilon/flye
+Struktural annotation is performed to identify locations of different element in the genome, which can later be assigned function. BRAKER3 was used for this annotation on the previously masked genome and the 6 RNA mapped bam files. BRAKER3 was run with the flags softmasking, which marks any non protein coding sequences in lower case letters, and the flag min_contig which ensures only contigs longer than 5000 bases are used. The contig size filter was used because of the contig quality scores after assembly, where contigs shorter than this value had lower coverage. 
 
 ### 9. Functional Annotation, eggNOGmapper
+After genome element locations were found in the previous step, each element was assigned a function using eggNOGmapper, version 2.1.13-gfbf-2024a. This step identifies which parts of the genome are protein coding, which is used to identify what the differentially expressed gene functions are. The flag go_evidence directed that only experimental evidence should be used for annotation, since enxperimental data has stronger evidential backing. The flag itype was used to specify that proteins was the input data and the gtf from BRAKER3 was used. The data base used was rackham and the database mode, specified with flag m, was diamond.
 
 ### 10. RNA read counting, featureCounter 
+To determine differential expression, the number or reads per protein coding exon sequence needs to be found. To count the reads, featureCounter version 2.1.1-GCC-13.3.0 was used. The default setting of counting exon reads was used, together with the flag p for paired read input files. With flag countreadpairs since this means reads are counted in paris instead of individually, which ensures reads are not double counted and therefore gives a true representation of how many reads are in the data. 
 
 ### 11. DE Analysis, DESeq2
-
+DeSeq2 was used to perform differential expression analysis in R. Counts lower than 10 were filtered out since they were not deemed significant and the data was normalized to improve analysis. The results were used to generate several plots showing visualizations of the expression of different samples and for different genes across samples. 
+ 
 ## Assembly Evaluation:
 ### BUSCO
+BUSCO was run by using the pilon polished genome as input and with the flag l specifying the dataset viridiplantae_odb10, same as used in the article. BUSCO provides statistical output on assembly statistics such as N50 value, number of contigs and total contig lenght, as well as complete BUSCO's,  complete single copy BUSCO's and complete duplicated BUSCO's. 
 
 ### QUAST
+QUAST provides similar analytical results to BUSCO and was run using only the polished genome. It provides plots of contig cumulative lenght, CG content and Nx plot and a report file containing information such as contig length, GC content and N50 values. 
