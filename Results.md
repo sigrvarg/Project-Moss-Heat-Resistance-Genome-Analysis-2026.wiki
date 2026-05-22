@@ -71,17 +71,42 @@ The initial quality assessment was performed with FastQC, 0.12.1-Java-17. FastQC
     </tr>
   </table>
 </div>
+
 ## Reads Trimming
 From Trimmomatic, the following number of reads were trimmed. For simplicity, 2 of the 6 RNA samples have been included 
+
 | Sample | Reads trimmed |
 | --- | --- |
-| | |
-| | |
-| | |
+| chr3 forward F1 | 242 919 |
+| Control 1 | 425 970 |
+| Heat 1 | 405 302 |
 ## Genome Assembly Evaluation
 The assembled genome was evaluated in several ways. Measures of assembly quality and visualization is used to evaluate and explain the results of the project. Here the evaluation results from Flye, 2.9.6-GCC-13.3.0, are displayed in a graph showing the contig assembly.  
 
 ### Flye assembly
+
+Table describing DNA long reads assembly metrics for assembly with Flye:
+| seq_name | length | cov. | circ. | repeat | mult. | alt_group | graph_path |
+|---|---:|---:|:---:|:---:|---:|:---:|---|
+| contig_2 | 5054216 | 598 | N | N | 1 | * | 2,31,-32,31,-32,31,-32,31 |
+| contig_45 | 2967182 | 601 | N | N | 1 | * | *,45,91,-92,-91 |
+| contig_35 | 1477378 | 567 | N | N | 1 | * | 35,* |
+| contig_50 | 1014908 | 605 | N | N | 1 | * | 50,58 |
+| contig_5 | 970270 | 594 | N | N | 1 | * | 5,94,-95,-94 |
+| contig_11 | 854722 | 612 | N | N | 1 | * | 11,1 |
+| contig_4 | 415380 | 590 | N | N | 1 | * | -93,3,-93,4,48,-49,48,-49,48 |
+| contig_37 | 87042 | 268 | N | N | 1 | * | *,37,-39 |
+| contig_6 | 64699 | 160 | N | N | 1 | * | *,6,* |
+| contig_51 | 43561 | 422 | N | N | 1 | * | *,51,* |
+| contig_34 | 31075 | 304 | N | N | 1 | * | 34 |
+| contig_40 | 13067 | 291 | N | N | 1 | * | *,40,* |
+| contig_38 | 10955 | 328 | N | N | 1 | * | *,38,* |
+| contig_56 | 8083 | 856 | N | N | 1 | * | 56,58 |
+| contig_33 | 4645 | 154 | N | N | 1 | * | 33 |
+| contig_20 | 3701 | 156 | N | N | 156 | * | *,20,* |
+| contig_19 | 3136 | 206 | N | N | 206 | * | *,19,* |
+| contig_15 | 2389 | 120 | N | N | 120 | * | *,15,* |
+
 
 <div align="center">
   <img 
