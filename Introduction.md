@@ -1,2 +1,3 @@
 ## Project Background and Aim Introduction
 
+As the effects of climate change leads to more frequent extreme weather, there is an interest in examining what genes are involved in heat resistance for plants with a tolerance for high temperatures. This has been studied in the moss _Niphotrichum japonicum_, where a de novo whole genome assembly was performed to answer this question (Zhou et al., 2023). This project aims to reproduce parts of the analysis and results found in the article, specifically assembly, annotation and differential expression, DE, analysis. This was done on chromsome 3, since the whole genome is big and would take time to analyze only one chromosome was chosen and chromosome 3 specifically was especially dense in relevant genes. 
