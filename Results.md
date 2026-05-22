@@ -256,7 +256,25 @@ The total number of genes found in the BRAKER3 run was 2612. Since the assembly 
 | g816 | Upregulated | - | 
 | g77 | Upregulated | - | 
 
+## FeatureCounts
+Table showing the statistical output of RNA feature counts for each sample. 
 
+| Category | Sample1 | Sample2 | Sample3 | Sample4 | Sample5 | Sample6 |
+|---|---:|---:|---:|---:|---:|---:|
+| Assigned | 1,501,879 | 1,270,677 | 1,325,787 | 1,324,749 | 1,297,095 | 1,491,729 |
+| Unassigned_Unmapped | 19,450,694 | 20,004,167 | 20,529,225 | 20,216,671 | 19,629,519 | 20,039,725 |
+| Unassigned_Read_Type | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_Singleton | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_MappingQuality | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_Chimera | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_FragmentLength | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_Duplicate | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_MultiMapping | 426,132 | 330,913 | 345,101 | 407,991 | 344,949 | 335,518 |
+| Unassigned_Secondary | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_NonSplit | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_NoFeatures | 130,839 | 153,446 | 125,868 | 129,805 | 119,849 | 158,105 |
+| Unassigned_Overlapping_Length | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_Ambiguity | 25,054 | 28,804 | 33,262 | 30,063 | 29,290 | 27,333 |
 ## De analysis 
 
 ### Heatmap
